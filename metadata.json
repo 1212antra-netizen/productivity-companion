@@ -1,0 +1,6 @@
+{
+  "name": "Smart AI Productivity Space",
+  "description": "An AI-powered productivity companion that proactively assists in planning, prioritizing, and scheduling tasks, tracking goals and habits, and auto-generating optimized schedules with deadlines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
